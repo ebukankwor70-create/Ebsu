@@ -2,6 +2,9 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { getFaculties, getNews } from "../services/api";
 
+// Fetch fresh data on each visit, so do not prerender at build time.
+export const dynamic = "force-dynamic";
+
 export default async function Home() {
   const [faculties, news] = await Promise.all([getFaculties(), getNews()]);
   return (

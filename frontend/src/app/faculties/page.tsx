@@ -1,6 +1,9 @@
 import PageShell from "../../components/PageShell";
 import { getFaculties } from "../../services/api";
 
+// Fetch fresh data on each visit, so do not prerender at build time.
+export const dynamic = "force-dynamic";
+
 export default async function Faculties() {
   const faculties = await getFaculties();
   return (
