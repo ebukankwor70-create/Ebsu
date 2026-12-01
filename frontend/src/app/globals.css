@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root { --blue: #0b2a55; --gold: #f2b632; --pale: #f1f5fb; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, sans-serif; color: #172033; background: #fff; line-height: 1.6; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.1; }
+h2 { font-size: 1.9rem; color: var(--blue); margin-bottom: 1rem; }
+h3 { color: var(--blue); font-size: 1.15rem; font-weight: 700; }
+.notice { background: var(--gold); text-align: center; padding: .4rem 1rem; font-size: .85rem; font-weight: 600; }
+.bar { background: var(--blue); color: #fff; display: flex; justify-content: space-between; align-items: center; padding: 1rem max(16px, calc((100% - 1100px) / 2)); gap: 1rem; }
+.bar a { color: #fff; text-decoration: none; }
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; }
+.mark { background: var(--gold); color: var(--blue); border-radius: 6px; padding: .2rem .5rem; }
+nav { display: flex; gap: 1.2rem; }
+.menu { display: none; position: relative; }
+.menu summary { cursor: pointer; }
+.menu div { position: absolute; right: 0; top: 2rem; background: var(--blue); padding: 1rem; width: 180px; z-index: 2; }
+.menu div a { display: block; padding: .4rem 0; }
+.hero { color: #fff; text-align: center; padding: 8rem 16px; background: linear-gradient(135deg, #0b2a55, #1d5a99); }
+.hero p { margin: 1.2rem 0 2rem; font-size: 1.15rem; }
+.button { background: var(--gold); color: var(--blue); padding: .8rem 1.5rem; border-radius: 6px; font-weight: 700; text-decoration: none; display: inline-block; }
+.wrap { max-width: 1132px; margin: 0 auto; padding: 3.5rem 16px; }
+.band { background: var(--pale); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+article { background: #fff; border: 1px solid #d9e1ee; border-top: 4px solid var(--gold); border-radius: 8px; padding: 1.3rem; }
+.photo { min-height: 200px; display: grid; place-items: center; text-align: center; padding: 1rem; border-radius: 8px; background: #dce6f4; color: var(--blue); }
+blockquote { margin: 1rem 0 .5rem; font-style: italic; }
+footer { background: var(--blue); color: #fff; text-align: center; padding: 3rem 16px; }
+footer h2 { color: var(--gold); }
+
+@media (max-width: 800px) {
+  nav { display: none; }
+  .menu { display: block; }
+  .two, .grid { grid-template-columns: 1fr; }
+  .hero { padding: 5rem 16px; }
+}

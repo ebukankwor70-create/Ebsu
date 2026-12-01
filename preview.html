@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Demo preview</title><style>
+
+:root { --blue: #0b2a55; --gold: #f2b632; --pale: #f1f5fb; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, sans-serif; color: #172033; background: #fff; line-height: 1.6; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.1; }
+h2 { font-size: 1.9rem; color: var(--blue); margin-bottom: 1rem; }
+h3 { color: var(--blue); font-size: 1.15rem; font-weight: 700; }
+.notice { background: var(--gold); text-align: center; padding: .4rem 1rem; font-size: .85rem; font-weight: 600; }
+.bar { background: var(--blue); color: #fff; display: flex; justify-content: space-between; align-items: center; padding: 1rem max(16px, calc((100% - 1100px) / 2)); gap: 1rem; }
+.bar a { color: #fff; text-decoration: none; }
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; }
+.mark { background: var(--gold); color: var(--blue); border-radius: 6px; padding: .2rem .5rem; }
+nav { display: flex; gap: 1.2rem; }
+.menu { display: none; position: relative; }
+.menu summary { cursor: pointer; }
+.menu div { position: absolute; right: 0; top: 2rem; background: var(--blue); padding: 1rem; width: 180px; z-index: 2; }
+.menu div a { display: block; padding: .4rem 0; }
+.hero { color: #fff; text-align: center; padding: 8rem 16px; background: linear-gradient(135deg, #0b2a55, #1d5a99); }
+.hero p { margin: 1.2rem 0 2rem; font-size: 1.15rem; }
+.button { background: var(--gold); color: var(--blue); padding: .8rem 1.5rem; border-radius: 6px; font-weight: 700; text-decoration: none; display: inline-block; }
+.wrap { max-width: 1132px; margin: 0 auto; padding: 3.5rem 16px; }
+.band { background: var(--pale); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+article { background: #fff; border: 1px solid #d9e1ee; border-top: 4px solid var(--gold); border-radius: 8px; padding: 1.3rem; }
+.photo { min-height: 200px; display: grid; place-items: center; text-align: center; padding: 1rem; border-radius: 8px; background: #dce6f4; color: var(--blue); }
+blockquote { margin: 1rem 0 .5rem; font-style: italic; }
+footer { background: var(--blue); color: #fff; text-align: center; padding: 3rem 16px; }
+footer h2 { color: var(--gold); }
+
+@media (max-width: 800px) {
+  nav { display: none; }
+  .menu { display: block; }
+  .two, .grid { grid-template-columns: 1fr; }
+  .hero { padding: 5rem 16px; }
+}
+</style><div id="top"><header><p class="notice">Demo website: fictional university, sample content only.</p><div class="bar"><a href="#top" class="brand"><span class="mark">EX</span>Example State University</a><nav aria-label="Main"><a href="#about">About</a><a href="#admissions">Admissions</a><a href="#faculties">Faculties</a><a href="#news">News</a><a href="#campus">Campus Life</a><a href="#contact">Contact</a></nav><details class="menu"><summary>Menu</summary><div><a href="#about">About</a><a href="#admissions">Admissions</a><a href="#faculties">Faculties</a><a href="#news">News</a><a href="#campus">Campus Life</a><a href="#contact">Contact</a></div></details></div></header><main><section class="hero"><h1>Find your programme.<br/>Shape your future.</h1><p>Explore learning, research and campus life at our demonstration university.</p><a class="button" href="#faculties">Explore faculties</a></section><section id="about" class="wrap two"><div><h2>Welcome to our university</h2><p>Example State University is a fictional institution created to show how a modern university website can work.</p></div><figure><div class="photo">Vice-Chancellor photo placeholder</div><blockquote>“Sample welcome message: we want every student to learn, ask questions and serve their community.”</blockquote><figcaption>Vice-Chancellor (sample)</figcaption></figure></section><section id="admissions" class="band"><div class="wrap"><h2>Admissions</h2><div class="grid"><article><h3>Undergraduate</h3><p>Sample entry route for first-degree applicants.</p></article><article><h3>Postgraduate</h3><p>Sample entry route for advanced study and research.</p></article><article><h3>Student and staff portals</h3><p>Coming in a later demo phase. No sign-in is available.</p></article></div></div></section><section id="faculties" class="wrap"><h2>Faculties and programmes</h2><div class="grid"><article><h3>Agriculture</h3><p>Crop science, animal science and agricultural economics.</p></article><article><h3>Education</h3><p>Teacher training across arts and science subjects.</p></article><article><h3>Engineering</h3><p>Civil, electrical and mechanical engineering.</p></article><article><h3>Management Sciences</h3><p>Accounting, banking and business administration.</p></article><article><h3>Science</h3><p>Computer science, biology, chemistry and physics.</p></article><article><h3>Social Sciences</h3><p>Economics, sociology and political science.</p></article></div></section><section id="news" class="wrap"><h2>News and events</h2><div class="grid"><article><small>Sample announcement</small><h3>Orientation week schedule</h3><p>A placeholder story about welcoming new students.</p></article><article><small>Sample research</small><h3>Student teams present projects</h3><p>A placeholder story about research and innovation.</p></article><article><small>Sample event</small><h3>Library study skills workshop</h3><p>A placeholder story about an upcoming academic event.</p></article></div></section><section id="campus" class="wrap"><h2>Campus life</h2><div class="grid"><div class="photo">Student activities: photo placeholder</div><div class="photo">Lecture halls: photo placeholder</div><div class="photo">Library and research: photo placeholder</div></div></section></main><footer id="contact"><h2>Contact</h2><p>Example State University (fictional)</p><p>info@university.example</p><p>This demo does not accept applications, passwords or payments.</p></footer></div>
