@@ -1,8 +1,9 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import { faculties, news } from "../components/content";
+import { getFaculties, getNews } from "../services/api";
 
-export default function Home() {
+export default async function Home() {
+  const [faculties, news] = await Promise.all([getFaculties(), getNews()]);
   return (
     <div id="top">
       <Header />

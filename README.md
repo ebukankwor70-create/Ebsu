@@ -23,8 +23,14 @@ Create an empty database called demo_university, then:
     npm run build
     npm start
 
-Check http://localhost:4000/api/faculties and /api/news.
-Run the frontend in a second terminal. Only the Faculties page uses the API so far;
-it shows built-in sample data if the API is unavailable.
+Endpoints (under http://localhost:4000/api):
+/health, /faculties, /faculties/science, /news, /news/ID (use an id from /news),
+/programmes, /programmes?level=POSTGRADUATE
+Run the frontend in a second terminal. The homepage and Faculties page use the API;
+they show built-in sample data if the API is unavailable.
 The Prisma schema is in backend/prisma. db push is for early development;
 create migrations before using data you need to keep.
+
+If you set up the database with the earlier version and db:setup fails, you can reset it with
+`npx prisma db push --force-reset`. WARNING: this deletes all data in the database named
+in .env. Use it only for this demo database, then run npm run db:seed again.

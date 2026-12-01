@@ -1,4 +1,4 @@
-import { faculties as fallback } from "../components/content";
+import { faculties as fallback, news as fallbackNews } from "../components/content";
 
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:4000/api";
 
@@ -12,5 +12,17 @@ export async function getFaculties(): Promise<ReadonlyArray<readonly [string, st
   } catch (error) {
     console.warn("Using fallback faculty data:", error);
     return fallback;
+  }
+}
+
+export async function getNews(): Promise<ReadonlyArray<readonly [string, string, string]>> {
+  try {
+    const res = await fetch(`${API_URL}/news`, { cache: "no-store", signal: AbortSignal.timeout(3000) });
+    if (!res.ok) throw new Error(`API returned ${res.status}`);
+    const data: { category: string; title: string; summary: string }[] = await res.json();
+    return data.map((n) => [n.category, n.title, n.summary] as const);
+  } catch (error) {
+    console.warn("Using fallback news data:", error);
+    return fallbackNews;
   }
 }

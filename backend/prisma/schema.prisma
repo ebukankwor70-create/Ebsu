@@ -11,6 +11,33 @@ model Faculty {
   id          Int    @id @default(autoincrement())
   name        String @unique
   description String
+  slug        String       @unique
+  departments Department[]
+}
+
+model Department {
+  id         Int         @id @default(autoincrement())
+  name       String
+  facultyId  Int
+  faculty    Faculty     @relation(fields: [facultyId], references: [id])
+  programmes Programme[]
+
+  @@unique([facultyId, name])
+}
+
+enum Level {
+  UNDERGRADUATE
+  POSTGRADUATE
+}
+
+model Programme {
+  id           Int        @id @default(autoincrement())
+  name         String
+  level        Level
+  departmentId Int
+  department   Department @relation(fields: [departmentId], references: [id])
+
+  @@unique([departmentId, name, level])
 }
 
 model News {
