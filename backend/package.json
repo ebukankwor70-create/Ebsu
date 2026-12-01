@@ -3,13 +3,25 @@
   "private": true,
   "scripts": {
     "db:setup": "prisma generate && prisma db push",
-    "db:seed": "npm run build && node --env-file=.env dist/seed.js",
-    "build": "tsc -p tsconfig.json",
-    "start": "node --env-file=.env dist/main.js"
+    "db:seed": "npm run build && node --env-file-if-exists=.env dist/seed.js",
+    "db:deploy": "prisma db push --skip-generate && node dist/seed.js",
+    "build": "prisma generate && tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/main.js"
   },
   "dependencies": {
-    "@nestjs/common": "^11", "@nestjs/core": "^11", "@nestjs/platform-express": "^11",
-    "@prisma/client": "^6", "reflect-metadata": "^0.2", "rxjs": "^7"
+    "@nestjs/common": "^11",
+    "@nestjs/core": "^11",
+    "@nestjs/platform-express": "^11",
+    "@prisma/client": "^6",
+    "reflect-metadata": "^0.2",
+    "rxjs": "^7",
+    "prisma": "^6"
   },
-  "devDependencies": { "prisma": "^6", "typescript": "^5", "@types/node": "^22" }
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^22"
+  },
+  "engines": {
+    "node": "22.x"
+  }
 }
