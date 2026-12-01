@@ -17,7 +17,11 @@ nav { display: flex; gap: 1.2rem; }
 .menu summary { cursor: pointer; }
 .menu div { position: absolute; right: 0; top: 2rem; background: var(--blue); padding: 1rem; width: 180px; z-index: 2; }
 .menu div a { display: block; padding: .4rem 0; }
-.hero { color: #fff; text-align: center; padding: 8rem 16px; background: linear-gradient(135deg, #0b2a55, #1d5a99); }
+.hero { color: #fff; text-align: center; padding: 10rem 16px; background: linear-gradient(rgba(6,26,56,.65), rgba(6,26,56,.45)), url("/images/campus.svg") center / cover; }
+.hero.small { padding: 4rem 16px; }
+.grid.pair { grid-template-columns: 1fr 1fr; }
+.steps { padding-left: 1.5rem; list-style: decimal; }
+.steps li { padding: .4rem 0; }
 .hero p { margin: 1.2rem 0 2rem; font-size: 1.15rem; }
 .button { background: var(--gold); color: var(--blue); padding: .8rem 1.5rem; border-radius: 6px; font-weight: 700; text-decoration: none; display: inline-block; }
 .wrap { max-width: 1132px; margin: 0 auto; padding: 3.5rem 16px; }
@@ -30,9 +34,16 @@ blockquote { margin: 1rem 0 .5rem; font-style: italic; }
 footer { background: var(--blue); color: #fff; text-align: center; padding: 3rem 16px; }
 footer h2 { color: var(--gold); }
 
+.landing { background: var(--blue); color: #fff; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2.5rem; padding: 3.5rem max(16px, calc((100% - 1100px) / 2)); }
+.landing h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); }
+.landing p { margin: 1.2rem 0 2rem; font-size: 1.15rem; }
+.landing img { width: 100%; height: auto; border-radius: 12px; border-bottom: 6px solid var(--gold); }
+
 @media (max-width: 800px) {
+  .landing { grid-template-columns: 1fr; padding-top: 2.5rem; padding-bottom: 2.5rem; }
   nav { display: none; }
   .menu { display: block; }
-  .two, .grid { grid-template-columns: 1fr; }
+  .two, .grid, .grid.pair { grid-template-columns: 1fr; }
   .hero { padding: 5rem 16px; }
+  .hero.small { padding: 3rem 16px; }
 }

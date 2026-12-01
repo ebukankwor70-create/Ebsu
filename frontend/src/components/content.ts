@@ -1,7 +1,7 @@
 // All content is invented sample text for a fictional university.
 export const nav = [
-  ["About", "about"], ["Admissions", "admissions"], ["Faculties", "faculties"],
-  ["News", "news"], ["Campus Life", "campus"], ["Contact", "contact"],
+  ["About", "/about"], ["Admissions", "/admissions"], ["Faculties", "/faculties"],
+  ["News", "/#news"], ["Campus Life", "/#campus"], ["Contact", "#contact"],
 ] as const;
 
 export const faculties = [

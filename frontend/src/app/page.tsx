@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import Footer from "../components/Footer";
 import { faculties, news } from "../components/content";
 
 export default function Home() {
@@ -6,10 +7,13 @@ export default function Home() {
     <div id="top">
       <Header />
       <main>
-        <section className="hero">
-          <h1>Find your programme.<br />Shape your future.</h1>
-          <p>Explore learning, research and campus life at our demonstration university.</p>
-          <a className="button" href="#faculties">Explore faculties</a>
+        <section className="landing">
+          <div>
+            <h1>Find your programme.<br />Shape your future.</h1>
+            <p>Explore learning, research and campus life at our demonstration university.</p>
+            <a className="button" href="/faculties">Explore faculties</a>
+          </div>
+          <img src="/images/students.jpg" width={626} height={417} alt="Four smiling young people with books and bags outside a building" />
         </section>
 
         <section id="about" className="wrap two">
@@ -57,12 +61,7 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <footer id="contact">
-        <h2>Contact</h2>
-        <p>Example State University (fictional)</p>
-        <p>info@university.example</p>
-        <p>This demo does not accept applications, passwords or payments.</p>
-      </footer>
+      <Footer />
     </div>
   );
 }
