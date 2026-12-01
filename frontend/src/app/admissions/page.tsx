@@ -11,6 +11,8 @@ export default function Admissions() {
   return (
     <PageShell title="Admissions" intro="Sample entry routes. This demo does not accept applications.">
       <section className="wrap">
+        <p><a className="button" href="/apply">Preview admission sign-up</a></p>
+        <br />
         <h2>Entry routes</h2>
         <div className="grid">{routes.map(([h, t]) => <article key={h}><h3>{h}</h3><p>{t}</p></article>)}</div>
       </section>

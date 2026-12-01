@@ -47,3 +47,8 @@ footer h2 { color: var(--gold); }
   .hero { padding: 5rem 16px; }
   .hero.small { padding: 3rem 16px; }
 }
+
+.row { margin-top: .8rem; }
+.row dt { font-size: .8rem; color: #5a657a; }
+.row dd { overflow-wrap: anywhere; }
+.landing .button { margin: 0 .5rem .6rem 0; }

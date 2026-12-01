@@ -12,7 +12,8 @@ export default async function Home() {
           <div>
             <h1>Find your programme.<br />Shape your future.</h1>
             <p>Explore learning, research and campus life at our demonstration university.</p>
-            <a className="button" href="/faculties">Explore faculties</a>
+            <a className="button" href="/faculties">Explore faculties</a>{" "}
+            <a className="button" href="/apply">Preview admission sign-up</a>
           </div>
           <img src="/images/students.jpg" width={626} height={417} alt="Four smiling young people with books and bags outside a building" />
         </section>
